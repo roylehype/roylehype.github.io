@@ -1,0 +1,747 @@
+@font-face {
+  font-family: "NDot 55";
+  src: url("fonts/NDot-55.otf") format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "NType82";
+  src: url("fonts/NType82-Regular.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NType82 Headline";
+  src: url("fonts/NType82-Headline.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NType82 Mono";
+  src: url("fonts/NType82Mono-Regular.otf") format("opentype");
+  font-display: swap;
+}
+
+/* Theme and shared layout */
+:root {
+  color-scheme: dark;
+  --bg: #101012;
+  --surface: #19191d;
+  --nav: #141417;
+  --text: #f1f1f3;
+  --muted: #b8b8c0;
+  --border: #303036;
+  --accent: #ff555c;
+  --button: #222227;
+  --hover: #2d2d34;
+  --width: 68rem;
+  --font-display: "NDot 55", "NType82 Headline", system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 6rem;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "NType82", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+main {
+  width: 100%;
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  flex: 1;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "NType82 Headline", "NType82", system-ui, sans-serif;
+  font-weight: 400;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 1rem;
+}
+h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+p {
+  max-width: 68ch;
+  margin: 0.75rem 0 1rem;
+  color: var(--muted);
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Navigation */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.mainnav {
+  background: var(--nav);
+  border-bottom: 1px solid var(--border);
+}
+.nav-container {
+  max-width: var(--width);
+  margin: auto;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.no-bullets {
+  list-style: none;
+  padding: 0;
+}
+.mainnav ul {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+}
+.mainnav a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+  color: var(--muted);
+}
+.mainnav a:hover,
+.mainnav a[aria-current="page"],
+.mainnav a[aria-current="true"] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+/* Homepage — dark Nothing-inspired design */
+.home {
+  --width: 86rem;
+  --surface: #141416;
+  --bg: #0d0d10;
+  --border: #3b3b42;
+}
+.home main {
+  padding: 0 1.5rem;
+}
+.home .content-page {
+  padding-block: 1.6rem;
+}
+.home .mainnav {
+  background: var(--bg);
+}
+.home .logo {
+  font:
+    2.25rem/1 "NDot 55",
+    monospace;
+  color: var(--text);
+  padding: 0;
+  border: 0;
+}
+.home section {
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.home h1,
+.home .section-heading h2,
+.home .info-row h2,
+.home .profile-card h2,
+.hina-modules > h4 {
+  font-family: var(--font-display);
+}
+.home h2 {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-left: 3px solid var(--accent);
+  padding-left: 0.85rem;
+}
+.home h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.label,
+.status,
+.placement,
+.profile-label {
+  font-family: "NType82 Mono", monospace;
+}
+
+.label,
+.status {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.home .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3rem;
+  padding: 2rem 0;
+}
+.hero-content {
+  min-width: 0;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.15;
+  margin: 1rem 0;
+}
+
+.hero-description {
+  max-width: 60ch;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.hero .label,
+.placement {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.85rem;
+}
+
+.placement {
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.home .profile-card h2 {
+  letter-spacing: normal;
+  text-transform: none;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+}
+
+.profile-list {
+  padding: 0 0.875rem;
+  border-radius: 1.125rem;
+  background: var(--button);
+}
+
+.profile-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.625rem 0;
+}
+
+.profile-item + .profile-item {
+  border-top: 1px solid var(--border);
+}
+
+.phosphor-icon {
+  flex: none;
+  margin: 0;
+}
+
+.profile-item .phosphor-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.5rem;
+  border-radius: 0.625rem;
+  background: var(--hover);
+}
+
+.profile-label {
+  display: block;
+  color: var(--text);
+  font-size: 0.875rem;
+}
+
+.profile-item p {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Technology tags and links */
+
+.technology-list,
+.inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.technology-list span {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+/* Featured HINA project */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid #64646b;
+  border-radius: 12px;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.status::before {
+  content: "";
+  display: inline-block;
+  width: 0.8rem;
+  height: 2px;
+  background: var(--accent);
+  margin: 0 0.5rem 0.2rem 0;
+}
+
+.inline-links a {
+  font-size: 0.85rem;
+  text-underline-offset: 0.2em;
+}
+
+/* About panels */
+
+html:has(.about-panel[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.about-panel {
+  width: min(52rem, calc(100% - 2rem));
+  height: min(44rem, 90dvh);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 1.125rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.about-panel[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-panel::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+.about-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.home .about-panel-heading h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--font-display);
+}
+
+.about-panel button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--button);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.about-panel button:hover {
+  background: var(--hover);
+}
+
+.about-panel iframe {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+}
+
+@media (min-width: 64rem) {
+  .about-panel {
+    width: min(78vw, 54rem);
+    height: min(72dvh, 38rem);
+  }
+}
+
+.about-panel.about-panel-large {
+  width: min(94vw, 100rem);
+  height: 94dvh;
+}
+
+.embedded-about header,
+.embedded-about footer,
+.embedded-about h1 {
+  display: none;
+}
+
+.embedded-about .home .content-page {
+  padding: 1rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.qualification-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.home .detail-card {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 1.125rem;
+  background: var(--surface);
+}
+
+.detail-card .phosphor-icon {
+  box-sizing: content-box;
+  padding: 0.5rem;
+  border-radius: 0.625rem;
+  background: var(--hover);
+}
+
+.home .detail-card h2 {
+  margin: 0.75rem 0 0.5rem;
+  padding: 0;
+  border: 0;
+  font-family: "NType82 Mono", monospace;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.detail-card p {
+  margin: 0;
+}
+
+.qualification-results,
+.qualification-results dd {
+  margin: 0;
+}
+
+.qualification-results div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.625rem;
+}
+
+.qualification-results div + div {
+  border-top: 1px solid var(--border);
+}
+
+.qualification-results dd {
+  color: var(--muted);
+}
+
+#contact a {
+  overflow-wrap: anywhere;
+}
+
+.hina-feature {
+  gap: 1.5rem;
+}
+
+.hina-feature-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+
+.hina-feature-copy .status {
+  display: inline-block;
+  margin: 0.35rem 0 0.75rem;
+}
+
+.hina-feature h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.hina-feature-preview {
+  margin: 0;
+  text-align: center;
+}
+
+.hina-feature-preview img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.hina-feature-preview figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.hina-modules {
+  border-top: 1px solid var(--border);
+  padding-top: 1.25rem;
+}
+
+.hina-modules > h4 {
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.module-card {
+  min-width: 0;
+  padding: 0.875rem;
+  border-radius: 1.125rem;
+  background: var(--button);
+}
+
+.module-icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: #dedee2;
+}
+
+.module-icon .phosphor-icon {
+  width: 1.375rem;
+  filter: brightness(0.16);
+}
+
+.module-card h5 {
+  margin: 0;
+  font-family: "NType82 Mono", monospace;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.module-card p {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+}
+
+/* About and technologies */
+
+.info-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--border);
+}
+
+.home .info-row section {
+  border: 0;
+  padding-right: 1.5rem;
+}
+
+.home .info-row section + section {
+  border-left: 1px solid var(--border);
+  padding-left: 1.5rem;
+  padding-right: 0;
+}
+
+/* Portfolio archive */
+
+.bottom-row {
+  grid-template-columns: 2fr 1fr;
+  border: 0;
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.archive-card {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+a.archive-card {
+  text-decoration: none;
+}
+
+a.archive-card:hover {
+  border-color: var(--accent);
+}
+
+.archive-card .version {
+  font:
+    1.5rem "NDot 55",
+    monospace;
+}
+
+.archive-card h3 {
+  font-size: 1rem;
+}
+
+.archive-card p {
+  margin: 0.2rem 0;
+  font-size: 0.85rem;
+}
+
+.archive-card .label {
+  font-size: 0.62rem;
+}
+
+/* Footer */
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+footer p {
+  margin: 0.25rem auto;
+}
+
+.home footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: var(--width);
+  margin: auto;
+  padding: 1rem 1.5rem;
+}
+
+.home footer p {
+  margin: 0;
+}
+
+/* Tablet layout */
+
+@media (max-width: 58rem) {
+  .home .hero,
+  .hina-feature-intro,
+  .info-row {
+    grid-template-columns: 1fr;
+  }
+
+  .home .hero {
+    gap: 1.5rem;
+  }
+
+  .module-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home .info-row section {
+    padding: 1.5rem 0;
+  }
+
+  .home .info-row section + section {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    padding: 1.5rem 0;
+  }
+}
+
+/* Mobile layout */
+
+@media (max-width: 40rem) {
+  html {
+    scroll-padding-top: 9rem;
+  }
+
+  .home main {
+    padding: 0 1rem;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .mainnav ul {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .mainnav a {
+    font-size: 0.875rem;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+  .placement {
+    display: inline-block;
+    margin: 1rem 0 0;
+    padding-block: 0.3rem;
+    padding-right: 0.75rem;
+  }
+  .archive-grid,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 23rem) {
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+}

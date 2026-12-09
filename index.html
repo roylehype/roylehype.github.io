@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kam Yiu Tang — software development student and personal projects."
+    />
+    <meta name="theme-color" content="#0d0d10" />
+    <link rel="stylesheet" href="basestyle.css" />
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="icons/site.webmanifest" />
+    <script src="about-panel.js" defer></script>
+    <title>Kam Yiu Tang | Portfolio</title>
+  </head>
+  <body class="home">
+    <header>
+      <nav class="mainnav" aria-label="Main navigation">
+        <div class="nav-container">
+          <a class="logo" href="index.html">KAM</a>
+          <ul class="no-bullets">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="demos.html">HINA API Demo</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="label">SOFTWARE DEVELOPMENT STUDENT</p>
+
+          <h1>HELLO, I'M KAM</h1>
+
+          <p class="hero-description">
+            I enjoy understanding how technology works, connecting systems
+            together and turning ideas into reality.
+          </p>
+
+          <p class="placement">SEEKING A 2027/28 INDUSTRIAL PLACEMENT</p>
+        </div>
+
+        <aside class="profile-card" aria-labelledby="profile-heading">
+          <h2 id="profile-heading">At a Glance</h2>
+          <div class="profile-list">
+            <div class="profile-item">
+              <img
+                class="phosphor-icon"
+                src="icons/phosphor/graduation-cap.svg"
+                width="22"
+                height="22"
+                alt=""
+              />
+
+              <div>
+                <span class="profile-label">Education</span>
+                <p>Second-year university student</p>
+              </div>
+            </div>
+
+            <div class="profile-item">
+              <img
+                class="phosphor-icon"
+                src="icons/phosphor/code.svg"
+                width="22"
+                height="22"
+                alt=""
+              />
+
+              <div>
+                <span class="profile-label">Primary language</span>
+                <p>Python</p>
+              </div>
+            </div>
+
+            <div class="profile-item">
+              <img
+                class="phosphor-icon"
+                src="icons/phosphor/stack.svg"
+                width="22"
+                height="22"
+                alt=""
+              />
+
+              <div>
+                <span class="profile-label">Featured project</span>
+                <p>
+                  <a href="#projects">HINA</a>, a personal assistant for my
+                  devices
+                </p>
+              </div>
+            </div>
+
+            <div class="profile-item">
+              <img
+                class="phosphor-icon"
+                src="icons/phosphor/game-controller.svg"
+                width="22"
+                height="22"
+                alt=""
+              />
+
+              <div>
+                <span class="profile-label">Outside of tech</span>
+                <p>Strength training &amp; gaming</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <div class="section-heading">
+          <h2 id="projects-heading">Featured Project</h2>
+        </div>
+
+        <article class="project-card hina-feature">
+          <div class="hina-feature-intro">
+            <div class="hina-feature-copy">
+              <h3>Project HINA</h3>
+              <span class="status">IN DEVELOPMENT</span>
+              <p>
+                HINA is a long-term personal software project designed to grow
+                alongside me, connecting my devices, applications and services
+                into one unified, self-hosted ecosystem. New features will be
+                developed around my everyday needs.
+              </p>
+              <h4>Current progress</h4>
+              <p>
+                I've developed a mobile-first dashboard using React and
+                TypeScript, featuring reusable components, device cards and a
+                central overview. My next milestone is connecting it to my home
+                server, starting with monitoring my Discord bots.
+              </p>
+            </div>
+            <figure class="hina-feature-preview">
+              <img
+                src="images/HINA-figma.png"
+                alt="Four screens from my HINA mobile Figma prototype"
+                width="1384"
+                height="769"
+                loading="lazy"
+              />
+              <figcaption>Current mobile prototype</figcaption>
+            </figure>
+          </div>
+          <div class="hina-modules">
+            <h4>Planned modules</h4>
+            <div class="module-grid">
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/cpu.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Core</h5>
+                <p>Central system for coordinating devices, services and AI.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/tree-structure.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Link</h5>
+                <p>Secure communication between my devices and home server.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/usb.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Pocket</h5>
+                <p>
+                  Portable access to my personal ecosystem from a USB drive.
+                </p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/folder.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Safe</h5>
+                <p>Self-hosted file storage, transfers and backups.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/lock-key.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Vault</h5>
+                <p>Protected storage for sensitive information.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/heartbeat.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA MyDay</h5>
+                <p>Health, activity and sleep tracking in one place.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/video-camera.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Vision</h5>
+                <p>
+                  Camera monitoring, event detection and a future vehicle
+                  dashcam.
+                </p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/shield-check.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>HINA Defence</h5>
+                <p>Network security, privacy, and ad and tracker blocking.</p>
+              </div>
+              <div class="module-card">
+                <span class="module-icon">
+                  <img
+                    class="phosphor-icon"
+                    src="icons/phosphor/plus.svg"
+                    width="25"
+                    height="25"
+                    alt=""
+                  />
+                </span>
+                <h5>Future modules</h5>
+                <p>New features developed around my evolving needs.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="info-row">
+        <section id="about">
+          <h2>A little about me</h2>
+          <p>
+            My name is Kam Yiu Tang, and I'm a second-year university student
+            studying software development at Staffordshire University.
+          </p>
+          <p>
+            I enjoy understanding how technology works and building practical
+            solutions that make everyday life simpler.
+          </p>
+          <p>
+            The Nothing Phone (1) got in intrested in Nothing's design and drew
+            me in their ecosystem. I love their minimal layout and dot-matrix
+            typography, which inspried the design this portfoilo and Project
+            HINA.
+          </p>
+          <div class="inline-links">
+            <a href="qualifications.html">Qualifications</a>
+            <a href="interest.html">My interests</a>
+          </div>
+        </section>
+        <section id="technologies">
+          <h2>Technologies</h2>
+          <p>Languages, frameworks and tools I have worked with.</p>
+          <div class="technology-list">
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Vite</span>
+            <span>Linux</span>
+            <span>Docker</span>
+            <span>Figma</span>
+          </div>
+        </section>
+      </div>
+
+      <div class="info-row bottom-row">
+        <section id="archive">
+          <h2>Portfolio archive</h2>
+          <p>A record of my development journey.</p>
+          <div class="archive-grid">
+            <a
+              class="archive-card"
+              href="archive/v1/index.html"
+              data-panel-title="Original portfolio"
+              data-panel-large
+            >
+              <span class="version">V1</span>
+              <div>
+                <h3>Original portfolio</h3>
+                <p>First-year university project.</p>
+                <span class="label">VIEW ORIGINAL PORTFOLIO</span>
+              </div>
+            </a>
+            <div class="archive-card">
+              <span class="version">V2</span>
+              <div>
+                <h3>Current portfolio</h3>
+                <p>Redesigned portfolio.</p>
+                <span class="label">CURRENT VERSION</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="contact">
+          <h2>Get in touch</h2>
+          <p>
+            I'm seeking an industrial placement to develop my technical skills,
+            gain professional experience and contribute to real-world projects.
+          </p>
+          <p>
+            <a href="mailto:kamyiutang210@gmail.com">kamyiutang210@gmail.com</a>
+          </p>
+          <p>
+            <a href="https://www.linkedin.com/in/kam-yiu-tang-145602280/">
+              LinkedIn
+            </a>
+          </p>
+        </section>
+      </div>
+    </main>
+    <dialog
+      class="about-panel"
+      id="about-panel"
+      aria-labelledby="about-panel-title"
+    >
+      <div class="about-panel-heading">
+        <h2 id="about-panel-title">About</h2>
+        <form method="dialog">
+          <button type="submit" autofocus>Close</button>
+        </form>
+      </div>
+      <iframe title="About details"></iframe>
+    </dialog>
+    <footer>
+      <p>&copy; 2026 Kam Yiu Tang</p>
+      <p>Designed & developed by me!</p>
+    </footer>
+  </body>
+</html>
